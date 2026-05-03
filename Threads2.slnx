@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Process/Process.csproj" />
+  <Project Path="Threads2/Threads2.csproj" />
+</Solution>
